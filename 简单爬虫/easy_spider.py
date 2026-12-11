@@ -6,3 +6,5 @@ print(r.text[:200])
 soup = BeautifulSoup(r.text,"html.parser")
 for a in soup.find_all("a"):
     print(a.get('href'))
+
+
